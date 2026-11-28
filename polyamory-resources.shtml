@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17876605291"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17876605291');
+  </script>
+
+  <meta charset="UTF-8" />
+  <title>Polyamory Resources – UK Polyamory Association</title>
+  <meta name="description" content="A curated list of polyamory and ethical non-monogamy resources from the UK Polyamory Association: UK groups and events, introductions, books, podcasts, support services, research and more." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" type="image/png" href="/images/logo.png" />
+
+</head>
+<body class="w-full md:w-4/5 md:mx-auto bg-sky-300 min-h-screen p-2 text-lg md:text-xl leading-relaxed">
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-2 md:items-stretch">
+
+    <!-- Header -->
+    <!--#include virtual="/includes/header.html" -->
+
+    <main id='main' class="md:col-span-2">
+      <section class="p-8 rounded-2xl ukpa-bg-cell shadow">
+        <article class="w-full space-y-4">
+          <h1 class="text-2xl font-extrabold">Polyamory Resources</h1>
+
+          <p>A curated list of polyamory and ethical non-monogamy resources, put together by the <a href="https://ukpolyamory.org/" class="underline underline-offset-2 hover:underline-offset-4">UK Polyamory Association (UKPA)</a>. UK resources are listed first where we have them.</p>
+          <p>Know something we've missed, or spotted a broken link? Please <a href="mailto:info@ukpolyamory.org" class="underline underline-offset-2 hover:underline-offset-4">email info@ukpolyamory.org</a>. This list is looking for a curator. If you'd like to help look after it, we'd love to hear from you.</p>
+          <p>The UKPA doesn't specifically endorse anything on this list. Please use your own judgement.</p>
+          <h2 class="text-2xl font-extrabold pt-4">Start here: the UKPA</h2>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://ukpolyamory.org/" class="underline underline-offset-2 hover:underline-offset-4">UKPA website</a>: who we are, membership, volunteering and our newsletter.</li>
+          <li>UKPA Community page (<a href="https://ukpolyamory.org/community.shtml" class="underline underline-offset-2 hover:underline-offset-4">ukpolyamory.org/community</a>): the best place to find poly people near you. It includes:</li>
+          </ul>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://ukpolyamory.org/calendar.shtml" class="underline underline-offset-2 hover:underline-offset-4">Community events calendar</a>: UK poly meet-ups and events.</li>
+          <li><a href="https://ukpolyamory.org/uk-groups-directory.shtml" class="underline underline-offset-2 hover:underline-offset-4">UK polyamory groups directory</a>: local groups across the UK.</li>
+          <li><a href="https://ukpolyamory.org/community-pages/index.shtml" class="underline underline-offset-2 hover:underline-offset-4">Groups with pages on the UKPA site</a>.</li>
+          <li><a href="https://ukpolyamory.org/international.shtml" class="underline underline-offset-2 hover:underline-offset-4">Polyamory organisations in other countries</a>.</li>
+          </ul>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://uk-polyamory-association.kit.com/6816ee904c" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">UKPA newsletter</a> and <a href="https://medium.com/@trustees_57837" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">UKPA blog</a>.</li>
+          <li><a href="https://ukpolyamory.org/resources.shtml" class="underline underline-offset-2 hover:underline-offset-4">Community Resources page</a>: UKPA leaflets and reports, plus useful guides from the wider community.</li>
+          <li>The UKPA is the UK member of the <a href="https://internationalpolyalliance.org/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">International Poly Alliance (IPA)</a>, a global alliance of national polyamory organisations.</li>
+          </ul>
+          <h2 class="text-2xl font-extrabold pt-4">New to polyamory?</h2>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://www.open-love.org/what-is-non-monogamy" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Non-monogamy 101</a> (OPEN): a clear, well-sourced introduction.</li>
+          <li><a href="https://www.morethantwo.com/polyamory-basics.html" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory basics</a> (More Than Two).</li>
+          <li><a href="https://www.polyphilia.blog/faq" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory resources and FAQ</a> by Leanne Yau (Poly Philia), a UK-based educator.</li>
+          <li><a href="https://www.polyamory.org.uk/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory UK</a>: long-running UK guide and FAQ.</li>
+          <li><a href="https://youtu.be/t5G9OuiMsZ4" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory 101</a>: introductory talk from Polyday London (video).</li>
+          <li><a href="https://www.insidehook.com/sex-and-dating/guide-types-ethical-non-monogamy" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The many types of ethical non-monogamy</a> (InsideHook).</li>
+          <li><a href="https://offescalator.com/what-escalator/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Off the relationship escalator</a>: what the "relationship escalator" is and alternatives to it.</li>
+          <li><a href="https://log.andie.se/post/26652940513/the-short-instructional-manifesto-for-relationship" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The short instructional manifesto for relationship anarchy</a> (Andie Nordgren).</li>
+          <li><a href="https://www.readyforpolyamory.com/post/the-relationship-anarchy-smorgasbord" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The relationship anarchy smorgasbord</a>: a tool for working out what you want from each relationship.</li>
+          <li><a href="https://freaksexual.com/2009/11/05/nonmonogamy-for-men-the-big-picture/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Non-monogamy for men: the big picture</a> (Freaksexual).</li>
+          </ul>
+          <h2 class="text-2xl font-extrabold pt-4">Community and events</h2>
+          <h3 class="text-xl font-extrabold pt-2">In the UK</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li>Start with the <a href="https://ukpolyamory.org/community.shtml" class="underline underline-offset-2 hover:underline-offset-4">UKPA Community page</a> for the full UK groups directory and events calendar.</li>
+          <li><a href="https://discord.gg/WRzqJpCFED" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">UK Polyamory Discord</a>: online community open to anyone in the UK.</li>
+          <li><a href="https://polydaylondon.uk/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyday</a>: the UK's long-running one-day polyamory conference, held in London.</li>
+          <li><a href="https://www.meetup.com/polylondon/events/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">London Polyamory Meetup Group</a>.</li>
+          <li><a href="https://teamup.com/ksmt7zqvai72zisjo4" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">ENM Fam London calendar</a>.</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">International</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://internationalpolyalliance.org/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">International Poly Alliance (IPA)</a>: alliance of national polyamory organisations. The UKPA is a member.</li>
+          <li><a href="https://ukpolyamory.org/international.shtml" class="underline underline-offset-2 hover:underline-offset-4">UKPA directory of polyamory organisations around the world</a>.</li>
+          <li><a href="https://www.open-love.org/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">OPEN (Organization for Polyamory and Ethical Non-monogamy)</a>: US organisation with lots of free resources (several are listed below).</li>
+          <li><a href="https://www.open-love.org/peer-support" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">OPEN free online peer support circles</a>.</li>
+          <li><a href="https://polyevents.blogspot.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Alan&#x27;s list of polyamory events</a>: conferences and retreats worldwide.</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">Social media</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://bsky.app/starter-pack/ng480.bsky.social/3lal6c7lfkw2y" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory Bluesky starter pack</a>.</li>
+          <li><a href="https://blueskystarterpack.com/polyamory" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">More polyamory Bluesky starter packs</a>.</li>
+          </ul>
+          <h2 class="text-2xl font-extrabold pt-4">Support and services</h2>
+          <h3 class="text-xl font-extrabold pt-2">Therapy and counselling</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://www.pinktherapy.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Pink Therapy</a>: UK directory of therapists specialising in gender, sex and relationship diversity, including polyamory.</li>
+          <li><a href="https://www.kapprofessionals.org/kap_directory/wpbdm-region/united-kingdom/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Kink Aware Professionals: UK listings</a>: practitioners who state their poly and kink awareness.</li>
+          <li><a href="https://www.polyfriendly.org/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Poly-Friendly Professionals Directory</a> (international).</li>
+          <li>Individual UK therapists:</li>
+          </ul>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://www.therapy.ehcoservices.co.uk/home" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Eunice Hung, E.H. Counselling</a>.</li>
+          <li><a href="https://www.counsellingingainsborough.co.uk/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Jeli Rose Therapy</a> (Gainsborough).</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">Celebrants (commitment ceremonies and weddings)</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://www.alternativeceremoniesuk.com/polyamorous-weddings-and-commitment-ceremonies/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Alternative Ceremonies UK</a> (Yorkshire).</li>
+          <li><a href="https://jessmaysspecialdays.com/polyamorous-wedding-ceremony/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Jess May&#x27;s Special Days</a> (London, Brighton and Sussex).</li>
+          <li><a href="https://www.theradicalcelebrant.co.uk/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The Radical Celebrant</a>.</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">Practical guides</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://www.open-love.org/end-of-life-planning" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">End-of-life planning guide</a> (OPEN): financial, healthcare and legal planning for non-monogamous families. US-focused, but many of the ideas apply in the UK.</li>
+          <li><a href="https://www.open-love.org/openworkplacestoolkit" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Open Workplaces toolkit</a> (OPEN): guidance and template policy wording for inclusive workplaces.</li>
+          <li><a href="https://www.open-love.org/mixers" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Meetup hosting guide</a> (OPEN): how to start and run a local poly group.</li>
+          </ul>
+          <h2 class="text-2xl font-extrabold pt-4">Parenting and families</h2>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://www.polyamparenting.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyam Parenting</a>: resources for raising children in polyamorous and other non-traditional families, including peer support groups, one-to-one support, a video library and articles. US-based, with free and sliding-scale help.</li>
+          <li><a href="https://sexedrescue.com/polyamory-family/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Children&#x27;s books featuring polyamorous families</a> (Sex Ed Rescue).</li>
+          </ul>
+          <h2 class="text-2xl font-extrabold pt-4">Tools</h2>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://polycul.es/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">polycul.es</a>: map your polycule.</li>
+          <li><a href="https://www.lovepye.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">PYE</a>: calendar app for polyamorous scheduling.</li>
+          <li><a href="https://megjohnandjustin.com/product/make-your-own-relationship-user-guide-3/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Make your own relationship user guide</a> (Meg-John & Justin): free zine.</li>
+          <li><a href="https://www.open-love.org/blog/50-non-monogamy-conversation-prompts" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">50 non-monogamy conversation prompts</a> (OPEN).</li>
+          <li><a href="https://odderbeing.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory conversation cards</a> (Odder Being).</li>
+          </ul>
+          <h2 class="text-2xl font-extrabold pt-4">Books</h2>
+          <h3 class="text-xl font-extrabold pt-2">Book lists</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://bookshop.org/lists/non-monogamy-non-fiction" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Non-monogamy non-fiction</a> (Bookshop.org list).</li>
+          <li><a href="https://bookshop.org/shop/open" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">OPEN&#x27;s non-monogamy bookshop</a>.</li>
+          <li><a href="https://drlizpowell.com/book-resources/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Book recommendations from Dr Liz Powell</a> (not all poly-specific).</li>
+          <li><a href="https://www.cosmopolitan.com/sex-love/a64073587/polyamory-books-resources-podcasts/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">19 polyamory books and resources</a> (Cosmopolitan).</li>
+          <li><a href="https://www.readyforpolyamory.com/post/polyamory-in-fiction" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory in fiction</a> (Ready for Polyamory).</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">Getting started and practical guides</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://www.amazon.co.uk/Ethical-Slut-Practical-Polyamory-Relationships/dp/0399579664" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The Ethical Slut</a> by Janet W. Hardy and Dossie Easton.</li>
+          <li><a href="https://www.simonandschuster.com/books/Opening-Up/Tristan-Taormino/9781573442954" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Opening Up</a> by Tristan Taormino.</li>
+          <li><a href="https://www.amazon.co.uk/dp/B07MBJD849" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The Smart Girl&#x27;s Guide to Polyamory</a> by Dedeker Winston.</li>
+          <li><a href="https://www.amazon.co.uk/World-Beyond-Monogamy-Polyamory-Relationships/dp/1734658746" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">A World Beyond Monogamy</a> by Jonathan Kent and Meg-John Barker.</li>
+          <li><a href="https://www.amazon.co.uk/Rewriting-Rules-Self-Help-Guide-Relationships/dp/1138043591" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Rewriting the Rules</a> by Meg-John Barker (plus the companion <a href="https://www.rewriting-the-rules.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Rewriting the Rules website</a>).</li>
+          <li><a href="https://www.amazon.co.uk/Polysecure-Attachment-Trauma-Consensual-Nonmonogamy/dp/1944934987" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polysecure</a> by Jessica Fern.</li>
+          <li><a href="https://www.tgjonesonline.co.uk/Product/Jessica-Fern/Polywise--a-deeper-dive-into-navigating-open-relationships/13297326" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polywise</a> by Jessica Fern and David Cooley.</li>
+          <li><a href="https://uk.jkp.com/products/the-anxious-persons-guide-to-nonmonogamy" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The Anxious Person&#x27;s Guide to Non-Monogamy</a> by Lola Phoenix.</li>
+          <li><a href="https://www.amazon.co.uk/Jealousy-Workbook-Exercises-Insights-Relationships/dp/0937609633" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The Jealousy Workbook</a> by Kathy Labriola.</li>
+          <li><a href="https://www.amazon.co.uk/Ask-Me-About-Polyamory-Cuddles/dp/099646011X" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Ask Me About Polyamory</a>: the best of the Kimchi Cuddles comics by Tikva Wolf.</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">For family and friends</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://uk.jkp.com/products/supporting-someone-polyamorous" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Supporting Someone Polyamorous</a> (Jessica Kingsley Publishers).</li>
+          <li><a href="https://www.goodreads.com/book/show/25707128" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Stories From the Polycule: Real Life in Polyamorous Families</a>, edited by Elisabeth Sheff.</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">Race and representation</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://www.amazon.co.uk/Loves-Color-Blind-Johnson-Patterson/dp/1944934464" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Love&#x27;s Not Color Blind</a> by Kevin A. Patterson.</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">History and background</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://uk.bookshop.org/p/books/sex-at-dawn-how-we-mate-why-we-stray-and-what-it-means-for-modern-relationships-christopher-ryan/2136263" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Sex at Dawn</a> by Christopher Ryan and Cacilda Jethá.</li>
+          <li><a href="https://www.penguin.co.uk/books/182429/the-origins-of-sex-by-dabhoiwala-faramerz/9780241955963" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The Origins of Sex</a> by Faramerz Dabhoiwala.</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">General relationship skills</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://www.amazon.co.uk/Nonviolent-Communication-Language-Life-Changing-Relationships-ebook/dp/B014OISVU4" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Nonviolent Communication</a> by Marshall B. Rosenberg.</li>
+          <li><a href="https://www.amazon.co.uk/Five-Love-Languages-Secret-Lasts/dp/0802473156" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The Five Love Languages</a> by Gary Chapman: quality time, words of affirmation, gifts, acts of service and physical touch.</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">For therapists</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://bookshop.org/p/books/the-handbook-of-consensual-non-monogamy-affirming-mental-health-practice-theodore-r-burnes/21720657?ean=9781538157138" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The Handbook of Consensual Non-Monogamy</a>: affirming mental health practice.</li>
+          <li><a href="https://www.instituteforrelationalintimacy.com/book" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory: A Clinical Toolkit for Therapists (and Their Clients)</a> by Martha Kauppi.</li>
+          </ul>
+          <h2 class="text-2xl font-extrabold pt-4">Podcasts</h2>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://www.multiamory.com/podcast" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Multiamory</a>: try the <a href="https://www.multiamory.com/podcast/180-mono-poly" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">mono/poly paradox episode</a>. Multiamory also has a <a href="https://www.multiamory.com/resources" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">resources page</a>.</li>
+          <li><a href="https://polyweekly.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory Weekly</a>.</li>
+          <li><a href="https://www.buzzsprout.com/2020709" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Poly Pocket Podcast</a>: a UK poly couple with children.</li>
+          <li><a href="https://podcasts.apple.com/gb/podcast/the-poly-pod-cast/id1682693068" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The Poly (Pod)Cast</a> with Siobhan Kenna and Richard Lewis.</li>
+          <li><a href="https://nnmpodcast.podbean.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Normalizing Non-Monogamy</a>: personal stories.</li>
+          </ul>
+          <h2 class="text-2xl font-extrabold pt-4">Blogs, websites and creators</h2>
+          <h3 class="text-xl font-extrabold pt-2">UK</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://polyamory.7thwave.io/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">The UK Poly Blog</a>.</li>
+          <li><a href="https://www.polyphilia.blog/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Poly Philia</a>: Leanne Yau, UK-based polyamory educator.</li>
+          <li><a href="https://www.rewriting-the-rules.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Rewriting the Rules</a>: Meg-John Barker's blog on relationships.</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">Elsewhere</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://www.morethantwo.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">More Than Two</a>.</li>
+          <li><a href="https://www.readyforpolyamory.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Ready for Polyamory</a>.</li>
+          <li><a href="https://polyinthemedia.blogspot.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory in the News</a>: long-running roundup of poly in the media.</li>
+          <li><a href="https://www.unicorns-r-us.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Unicorns-R-Us</a>.</li>
+          <li><a href="https://kimchicuddles.tumblr.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Kimchi Cuddles</a>: polyamory comics by Tikva Wolf.</li>
+          <li><a href="https://docs.google.com/document/d/1uzQyhrb1PqgAxwIJXOnK_vCFnFuT_Am9s7mkC6ass-I/edit" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Poly4Paly speaker list</a>: non-monogamy creators and the topics they cover, compiled for an online event.</li>
+          </ul>
+          <h2 class="text-2xl font-extrabold pt-4">Video, film and TV</h2>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://youtu.be/t5G9OuiMsZ4" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory 101</a> (Polyday London).</li>
+          <li><a href="https://www.youtube.com/watch?v=B3qkHyea_lI" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Is monogamy a social construct?</a> (Rowan Ellis).</li>
+          <li><a href="https://www.youtube.com/watch?v=-dtwId4MO-E" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Why US laws must expand beyond the nuclear family</a> (Diana Adams, TED).</li>
+          <li><a href="https://www.youtube.com/watch?v=BNda3w2zhsg" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">30 years of polyamory in sitcoms</a> and <a href="https://www.youtube.com/watch?v=hLptT5cwXSA" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">25 years of polyamory in cartoons</a> (Chill Polyamory).</li>
+          <li><a href="https://www.polyishmoviereviews.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Poly-ish Movie Reviews</a>, including a <a href="https://www.polyishmoviereviews.com/poly-ish-movies" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">list of poly-ish films</a>.</li>
+          </ul>
+          <h2 class="text-2xl font-extrabold pt-4">Research and academia</h2>
+          <h3 class="text-xl font-extrabold pt-2">Researchers</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://elisabethsheff.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Dr Elisabeth Sheff</a>: research on polyamorous families.</li>
+          <li><a href="https://danielscardoso.net/index.php/en/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Daniel Cardoso</a>.</li>
+          <li><a href="https://www.rewriting-the-rules.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Meg-John Barker</a>: UK writer and former academic on relationships and non-monogamy.</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">Research resources</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://groups.io/g/PolyamoryResearchers" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory researchers mailing list</a>.</li>
+          <li><a href="https://www.zotero.org/groups/1274647/consensual_non-monogamies_literature_list/library" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Consensual non-monogamies literature list</a> (Zotero).</li>
+          <li><a href="https://www.mmu.ac.uk/research/research-centres/rcass/our-expertise/cnm-moves" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">CNM-MOVES</a>: research project on consensual non-monogamies and social movements (Manchester Metropolitan University).</li>
+          <li><a href="https://scholar.google.com/scholar?q=polyamory" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Google Scholar search for &quot;polyamory&quot;</a>: for finding academic papers.</li>
+          <li>Example paper: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8023325/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Desire, familiarity, and engagement in polyamory: results from a national sample</a>.</li>
+          </ul>
+          <h3 class="text-xl font-extrabold pt-2">Facts, surveys and advocacy</h3>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://www.open-love.org/fact-sheet" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Non-monogamy fact sheet</a> (OPEN): sourced facts for journalists and advocates.</li>
+          <li><a href="https://www.open-love.org/blog/non-monogamy-media-guide" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Non-monogamy media guide</a> (OPEN): for journalists and content creators.</li>
+          <li><a href="https://www.open-love.org/communitysurvey" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">OPEN annual community survey</a>: data on the global non-monogamous community.</li>
+          <li><a href="https://www.div44cnm.org/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">APA Division 44 Consensual Non-monogamy Task Force</a> (US).</li>
+          <li><a href="https://polyamorylegal.org/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory Legal Advocacy Coalition</a> (US).</li>
+          <li><a href="https://docs.google.com/spreadsheets/d/1lXqgVEJ4OzSFzOwSaFGeAYgqryNn91vY1wB8eZy96SM/edit" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">OPEN: ENM / sex-positive directory</a>: spreadsheet of organisations, mostly US.</li>
+          </ul>
+          <p>Last tidied: 29 October 2026.</p>
+        </article>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <!--#include virtual="/includes/footer.html" -->
+
+  </div>
+</body>
+</html>
