@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17876605291"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17876605291');
+  </script>
+
+  <meta charset="UTF-8" />
+  <title>Articles of Association – UK Polyamory Association</title>
+  <meta name="description" content="The Memorandum and Articles of Association of UK Polyamory Association Ltd (company number 16262003), as registered at Companies House." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" type="image/png" href="/images/logo.png" />
+
+</head>
+<body class="w-full md:w-4/5 md:mx-auto bg-sky-300 min-h-screen p-2 text-lg md:text-xl leading-relaxed">
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-2 md:items-stretch">
+
+    <!-- Header -->
+    <!--#include virtual="/includes/header.html" -->
+
+    <main id='main' class="md:col-span-2">
+      <section class="p-8 rounded-2xl ukpa-bg-cell shadow">
+        <article class="w-full space-y-4">
+          <h1 class="text-2xl font-extrabold">Articles of Association</h1>
+
+          <p>
+            The UK Polyamory Association is a private company limited by guarantee,
+            <strong>UK Polyamory Association Ltd</strong> (company number
+            <a href="https://find-and-update.company-information.service.gov.uk/company/16262003" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">16262003</a>),
+            incorporated on 19 February 2025.
+          </p>
+
+          <p>
+            Below are our Memorandum and Articles of Association, exactly as registered at
+            Companies House on incorporation. This is the document that governs how the
+            Association is run.
+          </p>
+
+          <p>
+            <a href="/resources/ukpa-articles-of-association.pdf" target="_blank" rel="noopener"
+               class="inline-flex items-center px-4 py-2 rounded-md bg-red-400 text-white font-semibold shadow hover:brightness-95
+                      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-2">
+              Download the Memorandum &amp; Articles of Association (PDF)
+            </a>
+          </p>
+
+          <div class="rounded-lg overflow-hidden bg-white shadow">
+            <object data="/resources/ukpa-articles-of-association.pdf" type="application/pdf"
+                    class="w-full" style="height:80vh" aria-label="Memorandum and Articles of Association (PDF)">
+              <p class="p-4">
+                Your browser can't display the PDF here.
+                <a href="/resources/ukpa-articles-of-association.pdf" target="_blank" rel="noopener" class="underline underline-offset-2 hover:underline-offset-4">Open the PDF in a new tab</a>.
+              </p>
+            </object>
+          </div>
+
+          <p class="text-base opacity-80">
+            The definitive version is the one held on the public register at
+            <a href="https://find-and-update.company-information.service.gov.uk/company/16262003/filing-history" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Companies House</a>.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <!--#include virtual="/includes/footer.html" -->
+
+  </div>
+</body>
+</html>
