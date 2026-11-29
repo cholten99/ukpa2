@@ -13,22 +13,14 @@
   <div class="flex flex-wrap items-center justify-between gap-4">
     <!-- Brand -->
     <a href="/" class="flex items-center gap-2 lg:gap-3 shrink-0">
-      <img src="/images/logo.png" alt="UKPA logo" class="h-8 sm:h-14 lg:h-20" loading="lazy">
-      <span class="text-lg sm:text-2xl lg:text-3xl font-black leading-tight">UK Polyamory Association</span>
-    </a>
-
-    <!-- International Poly Alliance (top-right, from lg up) -->
-    <a href="https://internationalpolyalliance.org/" target="_blank" rel="noopener noreferrer"
-       class="hidden lg:flex items-center gap-3 ml-auto shrink-0 rounded hover:opacity-80
-              focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600">
-      <span class="text-right text-sm font-semibold leading-tight">Proud member of the<br>International Poly Alliance</span>
-      <img src="/images/ipa-logo.png" alt="International Poly Alliance logo" class="h-20 w-auto" loading="lazy">
+      <img src="/images/logo.png" alt="UKPA logo" class="h-8 sm:h-14 lg:h-16" loading="lazy">
+      <span class="text-lg sm:text-2xl min-[1850px]:text-3xl font-black leading-tight">UK Polyamory Association</span>
     </a>
 
     <!-- Desktop nav (from lg up) -->
-    <nav class="hidden lg:flex basis-full items-center gap-6" aria-label="Primary navigation">
+    <nav class="hidden lg:flex items-center gap-4 ml-auto" aria-label="Primary navigation">
       <!-- Primary links -->
-      <ul class="flex items-center gap-6 text-base md:text-lg">
+      <ul class="flex items-center gap-4 text-base min-[1850px]:text-lg">
         <li><a class="font-semibold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded" href="/about.shtml">About</a></li>
         <li><a class="font-semibold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded" href="/membership.shtml">Membership</a></li>
         <li><a class="font-semibold hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded" href="/volunteering.shtml">Volunteering</a></li>
@@ -47,7 +39,7 @@
       </a>
 
       <!-- Socials: tight 2×5 grid -->
-      <ul class="grid grid-cols-5 gap-x-3 gap-y-0.5 pl-2 content-start self-start leading-none" aria-label="Social links">
+      <ul class="grid grid-cols-5 gap-x-2 gap-y-0.5 pl-1 content-start self-start leading-none" aria-label="Social links">
         <li>
           <a href="mailto:info@ukpolyamory.org" aria-label="Email"
              class="inline-flex items-center px-1 py-0 leading-none rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 hover:opacity-80">
@@ -112,6 +104,15 @@
         </li>
       </ul>
     </nav>
+
+    <!-- International Poly Alliance (far right of the same row, from lg up; caption only on very wide screens) -->
+    <a href="https://internationalpolyalliance.org/" target="_blank" rel="noopener noreferrer"
+       title="Proud member of the International Poly Alliance"
+       class="hidden lg:flex items-center gap-2 shrink-0 rounded hover:opacity-80
+              focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600">
+      <span class="hidden min-[2200px]:block text-right text-xs font-semibold leading-tight">Proud member of the<br>International Poly Alliance</span>
+      <img src="/images/ipa-logo.png" alt="Proud member of the International Poly Alliance" class="h-16 w-auto" loading="lazy">
+    </a>
 
     <!-- Mobile burger (shown until lg) -->
     <button
