@@ -56,6 +56,7 @@
           <ul class="list-disc pl-6 space-y-1">
           <li><a href="https://www.open-love.org/what-is-non-monogamy" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Non-monogamy 101</a> (OPEN): a clear, well-sourced introduction.</li>
           <li><a href="https://www.morethantwo.com/polyamory-basics.html" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory basics</a> (More Than Two).</li>
+          <li><a href="https://poliamoris.com/en/polyamory/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">What is polyamory?</a> (Poliamoris): long introductory guide to the meaning, types and workings of polyamory.</li>
           <li><a href="https://www.polyphilia.blog/faq" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory resources and FAQ</a> by Leanne Yau (Poly Philia), a UK-based educator.</li>
           <li><a href="https://www.polyamory.org.uk/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory UK</a>: long-running UK guide and FAQ.</li>
           <li><a href="https://youtu.be/t5G9OuiMsZ4" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory 101</a>: introductory talk from Polyday London (video).</li>
@@ -86,6 +87,10 @@
           <ul class="list-disc pl-6 space-y-1">
           <li><a href="https://bsky.app/starter-pack/ng480.bsky.social/3lal6c7lfkw2y" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Polyamory Bluesky starter pack</a>.</li>
           <li><a href="https://blueskystarterpack.com/polyamory" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">More polyamory Bluesky starter packs</a>.</li>
+          </ul>
+          <h2 class="text-2xl font-extrabold pt-4">Dating apps and sites</h2>
+          <ul class="list-disc pl-6 space-y-1">
+          <li><a href="https://poliamoris.com/" target="_blank" rel="noopener noreferrer" class="underline underline-offset-2 hover:underline-offset-4">Poliamoris</a>: dating app and site for polyamorous and open-relationship people and couples. The UKPA has not tested it, so please take the usual care with any dating service.</li>
           </ul>
           <h2 class="text-2xl font-extrabold pt-4">Support and services</h2>
           <h3 class="text-xl font-extrabold pt-2">Therapy and counselling</h3>
